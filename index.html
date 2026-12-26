@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Xyvara Labs — Intelligent Products. Elegant Engineering.</title>
+<meta name="description" content="Xyvara Labs — Intelligent Products. Elegant Engineering. AI, Android, automation and web products built with precision.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2300e5ff'/%3E%3Cstop offset='1' stop-color='%238b5cf6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M20 15 L50 50 L80 15 L68 15 L50 38 L32 15 Z M20 85 L50 50 L80 85 L68 85 L50 62 L32 85 Z' fill='url(%23g)'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800;900&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+:root{--bg:#050a1a;--cyan:#00e5ff;--violet:#8b5cf6;--text:#e8eefc;--muted:#94a3c7;--glass:rgba(255,255,255,.045);--border:rgba(0,229,255,.18)}
+body{background:var(--bg);color:var(--text);font-family:Inter,system-ui,sans-serif;overflow-x:hidden}
+::selection{background:var(--cyan);color:#02101c}
+#bg{position:fixed;inset:0;z-index:0}
+.aurora{position:fixed;inset:-20%;z-index:0;pointer-events:none;background:radial-gradient(600px 400px at 20% 15%,rgba(0,229,255,.16),transparent 60%),radial-gradient(700px 500px at 85% 30%,rgba(139,92,246,.18),transparent 60%),radial-gradient(500px 400px at 50% 90%,rgba(0,229,255,.08),transparent 60%);filter:blur(10px);animation:drift 14s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translate(3%,2%) scale(1.05)}}
+main,header,footer{position:relative;z-index:1}
+header{position:fixed;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:16px 5vw;backdrop-filter:blur(14px);background:rgba(5,10,26,.55);border-bottom:1px solid rgba(255,255,255,.06);z-index:10}
+.logo{display:flex;gap:12px;align-items:center;font-weight:900;letter-spacing:.22em;font-size:15px}
+.logo svg{filter:drop-shadow(0 0 10px rgba(0,229,255,.8))}
+nav a{color:var(--muted);text-decoration:none;margin-left:26px;font-size:14px;font-weight:600}nav a:hover{color:var(--cyan)}
+@media(max-width:640px){nav{display:none}}
+.hero{min-height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:120px 20px 70px}
+.badge{font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.18em;color:var(--cyan);border:1px solid var(--border);background:var(--glass);padding:8px 16px;border-radius:999px;margin-bottom:28px}
+h1{font-size:clamp(52px,11vw,132px);font-weight:900;letter-spacing:.06em;line-height:.95;background:linear-gradient(100deg,#fff 10%,var(--cyan) 45%,var(--violet) 80%,#fff 110%);background-size:200% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 6s linear infinite}
+@keyframes shine{to{background-position:200% center}}
+.tag{margin-top:22px;font-size:clamp(18px,3vw,27px);font-weight:600;color:#c7d2f2}
+.sub{margin-top:14px;color:var(--muted);max-width:640px;line-height:1.7}
+.cta{margin-top:36px;display:flex;gap:14px;flex-wrap:wrap;justify-content:center}
+.btn{padding:14px 28px;border-radius:14px;font-weight:800;text-decoration:none;font-size:15px;transition:.25s}
+.btn-p{background:linear-gradient(100deg,var(--cyan),var(--violet));color:#04101e;box-shadow:0 0 34px rgba(0,229,255,.35)}.btn-p:hover{transform:translateY(-3px);box-shadow:0 0 50px rgba(139,92,246,.55)}
+.btn-g{border:1px solid var(--border);color:var(--text);background:var(--glass)}.btn-g:hover{border-color:var(--cyan);transform:translateY(-3px)}
+.stats{display:flex;gap:14px;margin-top:54px;flex-wrap:wrap;justify-content:center}
+.stat{background:var(--glass);border:1px solid rgba(255,255,255,.08);border-radius:16px;padding:16px 26px;backdrop-filter:blur(12px)}
+.stat b{font-size:24px;color:var(--cyan)}.stat span{display:block;color:var(--muted);font-size:12px;letter-spacing:.14em;margin-top:3px}
+section{padding:90px 5vw;max-width:1180px;margin:auto}
+.kicker{font-family:'JetBrains Mono',monospace;color:var(--cyan);letter-spacing:.24em;font-size:12px}
+h2{font-size:clamp(32px,5vw,50px);font-weight:900;margin:12px 0 14px}
+.lead{color:var(--muted);line-height:1.75;max-width:680px}
+.reveal{opacity:0;transform:translateY(34px);transition:opacity .8s ease,transform .8s ease}.reveal.in{opacity:1;transform:none}
+/* terminal */
+.term{margin-top:36px;background:rgba(3,8,20,.82);border:1px solid var(--border);border-radius:18px;overflow:hidden;box-shadow:0 24px 70px rgba(0,0,0,.5),0 0 40px rgba(0,229,255,.08);backdrop-filter:blur(14px)}
+.term-head{display:flex;align-items:center;gap:8px;padding:13px 18px;background:rgba(255,255,255,.04);border-bottom:1px solid rgba(255,255,255,.07);font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--muted)}
+.dot{width:12px;height:12px;border-radius:50%}.r{background:#ff5f57}.y{background:#febc2e}.g{background:#28c840}
+#out{padding:20px;font-family:'JetBrains Mono',monospace;font-size:14px;line-height:1.75;height:300px;overflow-y:auto;white-space:pre-wrap;word-break:break-word}
+#out .c{color:var(--cyan)}#out .v{color:#b79cff}#out .m{color:var(--muted)}#out a{color:var(--cyan)}
+.term-in{display:flex;gap:10px;align-items:center;padding:14px 20px;border-top:1px solid rgba(255,255,255,.07);font-family:'JetBrains Mono',monospace}
+.term-in span{color:var(--cyan);font-weight:700}
+#cmd{flex:1;background:none;border:none;outline:none;color:#fff;font-family:inherit;font-size:14px;caret-color:var(--cyan)}
+.chips{margin-top:14px;display:flex;gap:9px;flex-wrap:wrap}
+.chip{font-family:'JetBrains Mono',monospace;font-size:12px;padding:7px 14px;border-radius:999px;border:1px solid var(--border);background:var(--glass);color:var(--cyan);cursor:pointer}.chip:hover{background:rgba(0,229,255,.14)}
+/* cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px;margin-top:38px}
+.card{background:var(--glass);border:1px solid rgba(255,255,255,.09);border-radius:20px;padding:28px;backdrop-filter:blur(14px);transition:.3s;position:relative;overflow:hidden}
+.card:before{content:"";position:absolute;inset:0;background:radial-gradient(320px 200px at var(--mx,50%) var(--my,0%),rgba(0,229,255,.14),transparent 65%);opacity:0;transition:.3s;pointer-events:none}
+.card:hover{transform:translateY(-6px);border-color:var(--border);box-shadow:0 20px 50px rgba(0,0,0,.45)}
+.card:hover:before{opacity:1}
+.icon{font-size:34px;margin-bottom:16px}
+.card h3{font-size:21px;font-weight:800}
+.card p{color:var(--muted);line-height:1.7;margin:11px 0 18px;font-size:15px}
+.tags{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:20px}
+.tag2{font-family:'JetBrains Mono',monospace;font-size:11px;color:#b79cff;border:1px solid rgba(139,92,246,.4);padding:4px 10px;border-radius:999px}
+.card a{color:var(--cyan);font-weight:800;text-decoration:none;font-size:14px}.card a:hover{text-shadow:0 0 14px rgba(0,229,255,.8)}
+.philo{text-align:center;padding:110px 20px}
+.philo p{font-size:clamp(26px,4.6vw,46px);font-weight:900;line-height:1.35;max-width:900px;margin:auto}
+.philo em{font-style:normal;color:var(--cyan)} .philo strong{color:#b79cff}
+footer{border-top:1px solid rgba(255,255,255,.07);padding:36px 5vw;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:var(--muted);font-size:14px;background:rgba(3,7,18,.6);backdrop-filter:blur(12px)}
+footer a{color:var(--cyan);text-decoration:none;font-weight:700}
+</style></head><body>
+<canvas id="bg"></canvas><div class="aurora"></div>
+<header><div class="logo"><svg width="34" height="34" viewBox="0 0 100 100"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00e5ff"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient></defs><path d="M20 15 L50 50 L80 15 L68 15 L50 38 L32 15 Z M20 85 L50 50 L80 85 L68 85 L50 62 L32 85 Z" fill="url(#lg)"/></svg>XYVARA&nbsp;LABS</div>
+<nav><a href="#terminal">Terminal</a><a href="#projects">Projects</a><a href="#expertise">Expertise</a><a href="https://github.com/xyvara" target="_blank" rel="noopener">GitHub ↗</a></nav></header>
+<main>
+<div class="hero">
+<div class="badge">✦ INDEPENDENT PRODUCT LAB</div>
+<h1>XYVARA<br>LABS</h1>
+<p class="tag">Intelligent Products. Elegant Engineering.</p>
+<p class="sub">We design and ship focused software — AI tools, Android apps, automation and playful web experiences — where every detail earns its place.</p>
+<div class="cta"><a class="btn btn-p" href="#projects">Explore Projects ↓</a><a class="btn btn-g" href="#terminal">&gt;_ Open Terminal</a></div>
+<div class="stats"><div class="stat"><b>5+</b><span>SHIPPED PRODUCTS</span></div><div class="stat"><b>4</b><span>DISCIPLINES</span></div><div class="stat"><b>100%</b><span>BUILT IN PUBLIC</span></div></div>
+</div>
+
+<section id="terminal" class="reveal"><p class="kicker">// INTERACTIVE</p><h2>Talk to the lab.</h2>
+<p class="lead">A real working terminal. Type a command — or tap a chip — and explore Xyvara Labs the way engineers do.</p>
+<div class="term"><div class="term-head"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>&nbsp; xyvara@labs: ~/welcome</div>
+<div id="out" aria-live="polite"></div>
+<div class="term-in"><span>xyvara@labs:~$</span><input id="cmd" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="type 'help' and press Enter…" aria-label="Terminal command input"></div></div>
+<div class="chips"><button class="chip">help</button><button class="chip">projects</button><button class="chip">play</button><button class="chip">tool</button><button class="chip">about</button><button class="chip">clear</button></div>
+</section>
+
+<section id="projects" class="reveal"><p class="kicker">// SELECTED WORK</p><h2>Products, not prototypes.</h2>
+<p class="lead">Small, sharp, shipped. Each one solves one problem beautifully — or makes one game dangerously fun.</p>
+<div class="grid" id="cards"></div></section>
+
+<section id="expertise" class="reveal"><p class="kicker">// EXPERTISE</p><h2>What the lab does.</h2>
+<div class="grid">
+<div class="card"><div class="icon">🤖</div><h3>AI Products</h3><p>Intelligent features that feel invisible — smart assistants, inference-driven tools and AI woven into real workflows, not demos.</p></div>
+<div class="card"><div class="icon">📱</div><h3>Android Engineering</h3><p>Native-feel Android apps with premium interfaces, offline-first thinking and the polish users can feel in every tap.</p></div>
+<div class="card"><div class="icon">⚡</div><h3>Automation</h3><p>Bots, pipelines and scripts that quietly remove repetitive work — reliable, observable and built to run themselves.</p></div>
+<div class="card"><div class="icon">🌐</div><h3>Web Experiences</h3><p>Fast, animated, memorable web products — from interactive games to tools people bookmark and come back to.</p></div>
+</div></section>
+
+<div class="philo reveal"><p>Design with <em>intent.</em><br>Build with <strong>precision.</strong><br>Ship with <em>pride.</em></p></div>
+</main>
+<footer><span>✦ <b style="color:#e8eefc">XYVARA LABS</b> — Intelligent Products. Elegant Engineering.</span><span><a href="https://github.com/xyvara" target="_blank" rel="noopener">github.com/xyvara ↗</a></span></footer>
+<script>
+"use strict";
+/* ---------- particle / grid canvas ---------- */
+const cv=document.getElementById('bg'),ctx=cv.getContext('2d');let W,H,pts=[];
+function size(){W=cv.width=innerWidth;H=cv.height=innerHeight;
+ const n=Math.min(110,Math.floor(W*H/16000));pts=[];
+ for(let i=0;i<n;i++)pts.push({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.35,vy:(Math.random()-.5)*.35,r:Math.random()*1.8+.6,v:Math.random()<.35});}
+size();addEventListener('resize',size);
+let mx=-999,my=-999;addEventListener('pointermove',e=>{mx=e.clientX;my=e.clientY});
+(function draw(){ctx.clearRect(0,0,W,H);
+ ctx.strokeStyle='rgba(0,229,255,.045)';ctx.lineWidth=1;
+ const gap=64,off=(Date.now()/90)%gap;
+ for(let x=-gap+off;x<W;x+=gap){ctx.beginPath();ctx.moveTo(x,0);ctx.lineTo(x,H);ctx.stroke();}
+ for(let y=0;y<H;y+=gap){ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(W,y);ctx.stroke();}
+ for(const p of pts){p.x+=p.vx;p.y+=p.vy;
+  if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1;
+  const dx=p.x-mx,dy=p.y-my,d=Math.hypot(dx,dy);
+  if(d<130&&d>0){p.x+=dx/d*.7;p.y+=dy/d*.7;}
+  ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,7);
+  ctx.fillStyle=p.v?'rgba(167,139,250,.85)':'rgba(0,229,255,.85)';ctx.fill();}
+ for(let i=0;i<pts.length;i++)for(let j=i+1;j<pts.length;j++){
+  const a=pts[i],b=pts[j],d=Math.hypot(a.x-b.x,a.y-b.y);
+  if(d<125){ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);
+   ctx.strokeStyle='rgba(0,229,255,'+(0.13*(1-d/125))+')';ctx.stroke();}}
+ requestAnimationFrame(draw);})();
+
+/* ---------- projects ---------- */
+const PROJECTS=[
+ {icon:'🔔',name:'Bajao Phone Finder',desc:'Tap one phone, the other rings — even on silent. A find-my-phone companion built for real households, with anywhere-ring channels.',tags:['Android','Kotlin','Realtime'],url:'https://github.com/xyvara/bajao-phone-finder',cta:'View on GitHub ↗'},
+ {icon:'🐍',name:'Snake Game',desc:'The arcade classic, rebuilt for the modern browser — smooth controls, juicy feedback and zero install. Just play.',tags:['Web','Canvas','Game'],url:'https://xyvara.github.io/snake-game/',cta:'Play now ↗'},
+ {icon:'🧞',name:'Mini Akinator',desc:'Think of a character. The genie asks, reasons and guesses — a compact AI guessing game that reads your mind (almost).',tags:['AI','Game','Logic'],url:'https://github.com/xyvara/mini-akinator-game',cta:'View on GitHub ↗'},
+ {icon:'🌀',name:'Chaos Snake',desc:'Snake, but the arena fights back. Shifting rules, wild modifiers and pure arcade chaos in every run.',tags:['Web','Game','Chaos Mode'],url:'https://github.com/xyvara/chaos-snake',cta:'View on GitHub ↗'},
+ {icon:'▦',name:'QR Studio',desc:'A clean, fast QR toolkit — generate, style and export beautiful QR codes for links, Wi-Fi, contacts and more.',tags:['Tool','Web','Utility'],url:'https://github.com/xyvara/qr-studio',cta:'View on GitHub ↗'}
+];
+document.getElementById('cards').innerHTML=PROJECTS.map(p=>
+ '<article class="card"><div class="icon">'+p.icon+'</div><h3>'+p.name+'</h3><p>'+p.desc+'</p><div class="tags">'+
+ p.tags.map(t=>'<span class="tag2">'+t+'</span>').join('')+'</div><a href="'+p.url+'" target="_blank" rel="noopener">'+p.cta+'</a></article>').join('');
+document.querySelectorAll('.card').forEach(c=>c.addEventListener('pointermove',e=>{
+ const r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px');}));
+
+/* ---------- reveal on scroll ---------- */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+/* ---------- terminal ---------- */
+const out=document.getElementById('out'),input=document.getElementById('cmd');
+function print(html){const d=document.createElement('div');d.innerHTML=html;out.appendChild(d);out.scrollTop=out.scrollHeight;}
+function esc(s){return s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+const COMMANDS={
+ help:()=>print('<span class="c">Available commands</span>\n  <span class="v">projects</span>  list everything the lab has shipped\n  <span class="v">play</span>      games you can play right now\n  <span class="v">tool</span>      utilities &amp; apps\n  <span class="v">about</span>     what is Xyvara Labs?\n  <span class="v">clear</span>     clear the terminal'),
+ projects:()=>print('<span class="c">✦ Xyvara Labs — shipped products</span>\n'+PROJECTS.map(p=>'  '+p.icon+' <a href="'+p.url+'" target="_blank" rel="noopener">'+p.name+'</a> <span class="m">— '+p.tags.join(' · ')+'</span>').join('\n')),
+ play:()=>print('<span class="c">🎮 Ready to play</span>\n  🐍 <a href="https://xyvara.github.io/snake-game/" target="_blank" rel="noopener">Snake Game</a> <span class="m">— plays instantly in your browser</span>\n  🧞 <a href="https://github.com/xyvara/mini-akinator-game" target="_blank" rel="noopener">Mini Akinator</a> <span class="m">— the mind-reading genie</span>\n  🌀 <a href="https://github.com/xyvara/chaos-snake" target="_blank" rel="noopener">Chaos Snake</a> <span class="m">— snake, but unhinged</span>'),
+ tool:()=>print('<span class="c">🛠 Tools &amp; apps</span>\n  🔔 <a href="https://github.com/xyvara/bajao-phone-finder" target="_blank" rel="noopener">Bajao Phone Finder</a> <span class="m">— rings your other phone, even on silent</span>\n  ▦ <a href="https://github.com/xyvara/qr-studio" target="_blank" rel="noopener">QR Studio</a> <span class="m">— beautiful QR codes in seconds</span>'),
+ about:()=>print('<span class="c">✦ XYVARA LABS</span>\n  Intelligent Products. Elegant Engineering.\n  <span class="m">An independent product lab crafting AI tools, Android apps,\n  automation and web experiences. Design with intent.\n  Build with precision. Ship with pride.</span>'),
+ clear:()=>{out.innerHTML='';}
+};
+function run(raw){const cmd=raw.trim().toLowerCase();if(!cmd)return;
+ print('<span class="c">xyvara@labs:~$</span> '+esc(raw.trim()));
+ if(COMMANDS[cmd])COMMANDS[cmd]();
+ else print('<span class="m">command not found: '+esc(cmd)+' — type</span> <span class="v">help</span>');}
+input.addEventListener('keydown',e=>{if(e.key==='Enter'){run(input.value);input.value='';}});
+document.querySelectorAll('.chip').forEach(ch=>ch.addEventListener('click',()=>{run(ch.textContent);input.focus();}));
+document.querySelector('.term').addEventListener('click',()=>input.focus());
+/* typing welcome */
+const welcome=['✦ XYVARA LABS terminal v1.0','Intelligent Products. Elegant Engineering.','Type "help" to explore the lab.'];
+let li=0,ci=0,cur=document.createElement('div');out.appendChild(cur);
+(function type(){if(li>=welcome.length)return;
+ const line=welcome[li];
+ if(ci<=line.length){cur.innerHTML='<span class="'+(li===0?'c':'m')+'">'+esc(line.slice(0,ci))+'</span><span class="c">▌</span>';ci++;setTimeout(type,26);}
+ else{cur.innerHTML='<span class="'+(li===0?'c':'m')+'">'+esc(line)+'</span>';li++;ci=0;cur=document.createElement('div');out.appendChild(cur);setTimeout(type,240);}})();
+</script></body></html>
