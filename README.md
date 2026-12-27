@@ -8,7 +8,7 @@ The official single-page website of **Xyvara Labs**, an independent product lab 
 
 - Animated particle / aurora canvas hero
 - A real working terminal — try `help`, `projects`, `play`, `tool`, `about`, `clear`
-- Project showcase: Xyvara Chess, Gravity Breaker, Snake Game, Mini Akinator, Chaos Snake, QR Studio, Bajao Phone Finder
+- Project showcase: Xyvara Chess, Gravity Breaker, Snake Game, MindReader X, Chaos Snake, QR Studio, Bajao Phone Finder
 - Premium dark-navy glassmorphism with electric cyan / violet glow
 - Single `index.html` — inline CSS/JS, zero build step, fully responsive
 
