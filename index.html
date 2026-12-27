@@ -31,7 +31,11 @@ h1{font-size:clamp(52px,11vw,132px);font-weight:900;letter-spacing:.06em;line-he
 .stats{display:flex;gap:14px;margin-top:54px;flex-wrap:wrap;justify-content:center}
 .stat{background:var(--glass);border:1px solid rgba(255,255,255,.08);border-radius:16px;padding:16px 26px;backdrop-filter:blur(12px)}
 .stat b{font-size:24px;color:var(--cyan)}.stat span{display:block;color:var(--muted);font-size:12px;letter-spacing:.14em;margin-top:3px}
-section{padding:90px 5vw;max-width:1180px;margin:auto}
+section{padding:90px 5vw;max-width:1180px;margin:auto;scroll-margin-top:84px}
+.quicknav{position:relative;z-index:1;display:flex;gap:10px;flex-wrap:wrap;justify-content:center;padding:22px 20px 6px}
+.quicknav a{color:var(--muted);text-decoration:none;font-size:14px;font-weight:700;border:1px solid rgba(255,255,255,.1);background:var(--glass);padding:9px 18px;border-radius:999px;transition:.25s}
+.quicknav a:hover{color:var(--cyan);border-color:var(--border)}
+.anchor-alias{position:relative;top:-84px;display:block;height:0}
 .kicker{font-family:'JetBrains Mono',monospace;color:var(--cyan);letter-spacing:.24em;font-size:12px}
 h2{font-size:clamp(32px,5vw,50px);font-weight:900;margin:12px 0 14px}
 .lead{color:var(--muted);line-height:1.75;max-width:680px}
@@ -67,7 +71,7 @@ footer a{color:var(--cyan);text-decoration:none;font-weight:700}
 </style></head><body>
 <canvas id="bg"></canvas><div class="aurora"></div>
 <header><div class="logo"><svg width="34" height="34" viewBox="0 0 100 100"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00e5ff"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient></defs><path d="M20 15 L50 50 L80 15 L68 15 L50 38 L32 15 Z M20 85 L50 50 L80 85 L68 85 L50 62 L32 85 Z" fill="url(#lg)"/></svg>XYVARA&nbsp;LABS</div>
-<nav><a href="#terminal">Terminal</a><a href="#projects">Projects</a><a href="#expertise">Expertise</a><a href="https://github.com/xyvara" target="_blank" rel="noopener">GitHub ↗</a></nav></header>
+<nav><a href="#the-studio">The Studio</a><a href="#featured-work">Featured Work</a><a href="#live-products">Live Products</a><a href="#technology">Technology</a><a href="#philosophy">Philosophy</a><a href="https://github.com/xyvara" target="_blank" rel="noopener">GitHub ↗</a></nav></header>
 <main>
 <div class="hero">
 <div class="badge">✦ INDEPENDENT PRODUCT LAB</div>
@@ -77,6 +81,10 @@ footer a{color:var(--cyan);text-decoration:none;font-weight:700}
 <div class="cta"><a class="btn btn-p" href="#projects">Explore Projects ↓</a><a class="btn btn-g" href="#terminal">&gt;_ Open Terminal</a></div>
 <div class="stats"><div class="stat"><b>5+</b><span>SHIPPED PRODUCTS</span></div><div class="stat"><b>4</b><span>DISCIPLINES</span></div><div class="stat"><b>100%</b><span>BUILT IN PUBLIC</span></div></div>
 </div>
+<div class="quicknav" aria-label="Quick navigation"><a href="#the-studio">The Studio</a><a href="#featured-work">Featured Work</a><a href="#live-products">Live Products</a><a href="#technology">Technology</a><a href="#philosophy">Philosophy</a></div>
+
+<section id="the-studio" class="reveal"><p class="kicker">// THE STUDIO</p><h2>An independent product engineering studio.</h2>
+<p class="lead">Xyvara Labs builds AI systems, Android applications, automation platforms and premium digital experiences — designed with precision, engineered for performance, and shipped in public.</p></section>
 
 <section id="terminal" class="reveal"><p class="kicker">// INTERACTIVE</p><h2>Talk to the lab.</h2>
 <p class="lead">A real working terminal. Type a command — or tap a chip — and explore Xyvara Labs the way engineers do.</p>
@@ -86,10 +94,12 @@ footer a{color:var(--cyan);text-decoration:none;font-weight:700}
 <div class="chips"><button class="chip">help</button><button class="chip">projects</button><button class="chip">play</button><button class="chip">tool</button><button class="chip">about</button><button class="chip">clear</button></div>
 </section>
 
+<span class="anchor-alias" id="featured-work"></span><span class="anchor-alias" id="live-products"></span>
 <section id="projects" class="reveal"><p class="kicker">// SELECTED WORK</p><h2>Products, not prototypes.</h2>
 <p class="lead">Small, sharp, shipped. Each one solves one problem beautifully — or makes one game dangerously fun.</p>
 <div class="grid" id="cards"></div></section>
 
+<span class="anchor-alias" id="technology"></span>
 <section id="expertise" class="reveal"><p class="kicker">// EXPERTISE</p><h2>What the lab does.</h2>
 <div class="grid">
 <div class="card"><div class="icon">🤖</div><h3>AI Products</h3><p>Intelligent features that feel invisible — smart assistants, inference-driven tools and AI woven into real workflows, not demos.</p></div>
@@ -98,7 +108,7 @@ footer a{color:var(--cyan);text-decoration:none;font-weight:700}
 <div class="card"><div class="icon">🌐</div><h3>Web Experiences</h3><p>Fast, animated, memorable web products — from interactive games to tools people bookmark and come back to.</p></div>
 </div></section>
 
-<div class="philo reveal"><p>Design with <em>intent.</em><br>Build with <strong>precision.</strong><br>Ship with <em>pride.</em></p></div>
+<div class="philo reveal" id="philosophy" style="scroll-margin-top:84px"><p>Design with <em>intent.</em><br>Build with <strong>precision.</strong><br>Ship with <em>pride.</em></p></div>
 </main>
 <footer><span>✦ <b style="color:#e8eefc">XYVARA LABS</b> — Intelligent Products. Elegant Engineering.</span><span><a href="https://github.com/xyvara" target="_blank" rel="noopener">github.com/xyvara ↗</a></span></footer>
 <script>
