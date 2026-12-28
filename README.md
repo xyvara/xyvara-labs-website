@@ -1,29 +1,9 @@
-# ✦ Xyvara Labs — Website
+# Xyvara Labs — Website
 
-**Intelligent Products. Elegant Engineering.**
+Official site of Xyvara Labs. Small tools and games, made properly.
 
-The official single-page website of **Xyvara Labs**, an independent product lab crafting AI tools, Android apps, automation and web experiences.
+Pages: Home, Work, Tools, Games, About, Contact. Plain HTML, CSS and a little JavaScript. No build step.
 
-## Highlights
+Live: https://xyvara-labs.vercel.app
 
-- Animated particle / aurora canvas hero
-- A real working terminal — try `help`, `projects`, `play`, `tool`, `about`, `clear`
-- Project showcase: Xyvara Chess, Gravity Breaker, Snake Game, MindReader X, Chaos Snake, QR Studio, Bajao Phone Finder
-- Premium dark-navy glassmorphism with electric cyan / violet glow
-- Single `index.html` — inline CSS/JS, zero build step, fully responsive
-
-## Run locally
-
-Open `index.html` in any browser, or serve the folder:
-
-```bash
-npx serve .
-```
-
-## Philosophy
-
-> Design with intent. Build with precision. Ship with pride.
-
----
-
-✦ Xyvara Labs · [github.com/xyvara](https://github.com/xyvara)
+Run it: open index.html, or serve this folder with any static server.
